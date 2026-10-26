@@ -1,0 +1,61 @@
+# ------------------------------------------------------------------
+# Job search preferences — edit freely; the agent reads this every run.
+# ------------------------------------------------------------------
+name: Kris Renaldi
+home_base: New Jersey / New York City Metropolitan Area
+links:
+  linkedin: ""      # optional: paste your LinkedIn URL
+  website: ""       # optional
+  github: ""        # optional
+
+target_roles:
+  - Senior Full-Stack Engineer
+  - Senior Frontend Engineer
+  - Design Systems Engineer
+  - Software Engineer (senior-level scope)
+
+seniority: Senior   # IC level to aim for; Staff roles are fine if a strong fit
+
+core_strengths:
+  - React, TypeScript, Redux Toolkit/Saga, Next.js, Vite, MUI, Storybook
+  - Design systems, component libraries, WCAG accessibility
+  - Node.js, REST/GraphQL, PostgreSQL, MongoDB
+  - AWS (Lambda, API Gateway, EKS), Docker, Kubernetes, CI/CD
+  - Auth modernization (Okta, OAuth 2.0, OIDC)
+  - Agentic AI development and AI-assisted engineering workflows
+  - Mentoring, code review culture, incident response
+
+location:
+  remote_only: true
+  country: United States
+
+compensation:
+  min_base_usd: 150000
+  include_if_salary_unlisted: true   # many postings omit pay; keep them but flag it
+
+industries: any   # open to any industry
+
+exclusions:
+  companies:
+    - Compass International Holdings
+    - ASG
+  exclude_staffing_agencies: true
+  exclude_industries:
+    - Crypto
+    - Web3
+    - Blockchain
+
+search:
+  max_roles: 10              # default number of roles in each report
+  posted_within_days: 30     # ignore stale postings
+  preferred_sources:         # job boards / ATS hosts the agent should favor
+    - boards.greenhouse.io
+    - job-boards.greenhouse.io
+    - jobs.lever.co
+    - jobs.ashbyhq.com
+    - apply.workable.com
+    - builtin.com
+    - wellfound.com
+    - remoteok.com
+    - weworkremotely.com
+    - company career pages
